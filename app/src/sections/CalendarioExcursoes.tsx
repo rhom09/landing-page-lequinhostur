@@ -258,7 +258,7 @@ export function CalendarioExcursoes() {
             className={`flex flex-col sm:flex-row items-start sm:items-center gap-3 mb-12 ${isVisible ? 'animate-fade-in-up' : 'opacity-0'}`}
           >
             <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-lekinhos-gray-dark">
-              Calendário de excursões 2026
+              Calendário de excursões 2027
             </h2>
             <span className="bg-accent text-lekinhos-gray-dark text-xs font-bold px-3 py-1 rounded-lg">
               NOVO

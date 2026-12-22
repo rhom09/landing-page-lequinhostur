@@ -68,7 +68,7 @@ export function HeroSection() {
               className="flex items-center gap-2 bg-accent text-lekinhos-gray-dark px-8 py-3.5 rounded-full font-semibold text-sm hover:bg-accent-hover transition-all duration-200 shadow-lg"
             >
               <Calendar className="w-4 h-4" />
-              Ver agenda 2026
+              Ver agenda 2027
             </a>
             <a
               href={WHATSAPP_LINK}
