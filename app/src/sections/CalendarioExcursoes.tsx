@@ -8,7 +8,7 @@ import type { Excursao, SanityImage } from '@/types/sanity';
 const EXCURSOES = [
   {
     img: '/destino-porto-de-galinhas.jpg',
-    data: '15 JAN 2026',
+    data: '15 JAN 2027',
     titulo: 'Porto de Galinhas - 5 dias',
     status: 'Vagas abertas',
     statusColor: 'bg-green-100 text-green-700',
@@ -20,7 +20,7 @@ const EXCURSOES = [
   },
   {
     img: '/destino-campos-do-jordao.jpg',
-    data: '22 FEV 2026',
+    data: '22 FEV 2027',
     titulo: 'Campos do Jordão - 3 dias',
     status: 'Últimas vagas',
     statusColor: 'bg-accent/20 text-lekinhos-gray-dark',
@@ -32,7 +32,7 @@ const EXCURSOES = [
   },
   {
     img: '/destino-aparecida.jpg',
-    data: '08 MAR 2026',
+    data: '08 MAR 2027',
     titulo: 'Aparecida do Norte - 2 dias',
     status: 'Vagas abertas',
     statusColor: 'bg-green-100 text-green-700',
@@ -44,7 +44,7 @@ const EXCURSOES = [
   },
   {
     img: '/destino-gramado.jpg',
-    data: '10 JUL 2026',
+    data: '10 JUL 2027',
     titulo: 'Gramado e Canela - 4 dias',
     status: 'Vagas abertas',
     statusColor: 'bg-green-100 text-green-700',
@@ -56,7 +56,7 @@ const EXCURSOES = [
   },
   {
     img: '/destino-natal.jpg',
-    data: '20 JUN 2026',
+    data: '20 JUN 2027',
     titulo: 'Natal e Pipa - 5 dias',
     status: 'Últimas vagas',
     statusColor: 'bg-accent/20 text-lekinhos-gray-dark',
